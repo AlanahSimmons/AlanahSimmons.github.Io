@@ -1,0 +1,43 @@
+
+/* Overall page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fceef3;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #8e4568;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #8e4568;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.6;
+}
